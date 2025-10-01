@@ -48,6 +48,10 @@ body {
     border-radius: 50px;
 }
 
+.imglogo-2 {
+    display: none;
+}
+
 .logo {
     display: flex;
     /* flex-direction: column; */
@@ -83,7 +87,7 @@ body {
 }
 
 svg {
-    padding-top: 2px;
+    padding-top: 1.4px solid white;
 }
 
 .dropitem:hover {
@@ -95,6 +99,7 @@ svg {
 .nav-buttons {
     display: flex;
     gap: .6rem;
+    align-items: center;
 }
 
 .login-button {
@@ -107,7 +112,7 @@ svg {
     font-weight: 400;
     font-size: 1.125rem;
     background-color: transparent;
-    border: 1.2px solid var(--primary-color-text);
+    border: 1 1.4px solid white solid var(--primary-color-text);
     padding: 0.8rem 1.5rem;
     transition: all .3s ease;
 }
@@ -138,6 +143,40 @@ svg {
     cursor: pointer;
     background-color: var(--secondary-hover);
     transform: translateY(-3px);
+}
+
+.ham-menu {
+    display: none;
+}
+
+@media (max-width:768px) {
+
+    .nav-middle-dropdowns,
+    .login-button {
+        display: none;
+    }
+
+    .imglogo-1 {
+        display: none;
+    }
+
+    .imglogo-2 {
+        display: block;
+    }
+
+    .start-button {
+        font-size: 1rem;
+        padding: 20px 20px;
+        height: 36px;
+    }
+
+    .ham-menu {
+        display: block;
+    }
+
+    .navbar {
+        padding: .6rem 1rem;
+    }
 }
 
 .header {
@@ -180,6 +219,7 @@ svg {
 }
 
 .email-input {
+    text-align: center;
     background-color: white;
     display: flex;
     border-radius: 50px;
@@ -192,8 +232,8 @@ svg {
 .start-button-arrow {
     gap: 4px;
     display: flex;
+    justify-content: center;
     align-items: center;
-    height: 46px;
     line-height: 1;
     font-family: inherit;
     color: var(--primary-color-text);
@@ -201,7 +241,7 @@ svg {
     border-radius: 50px;
     border: none;
     background-color: var(--secondary-color);
-    padding: 2rem 1.5rem;
+    padding: 1.2rem 1.5rem;
     transition: all .3s ease;
 }
 
@@ -216,6 +256,49 @@ svg {
     border: none;
     padding: 0 120px 0 28px;
     transition: all .3s ease;
+}
+
+@media (max-width:768px) {
+    .big-text {
+        font-size: 2.5rem;
+        margin-bottom: 0;
+    }
+
+    .header {
+        background: url(Hero-Section-bg-mobile.png) center/cover no-repeat;
+        height: 100%;
+        margin-top: 2rem;
+    }
+
+    .sub-text {
+        font-size: 1rem;
+    }
+
+    .email-input {
+        flex-direction: column;
+        border: none;
+        background-color: transparent;
+        box-shadow: none;
+        width: 70%;
+    }
+
+    .input-box {
+        font-size: 1rem;
+        padding: 17px 16px;
+        border: 1px solid #85857a;
+
+    }
+
+    .start-button-arrow {
+        font-size: 1rem;
+        padding: 16px 12px;
+    }
+
+    .mini-text {
+        width: 55%;
+        line-height: 1.4;
+        text-align: center;
+    }
 }
 
 .record-boxes {
@@ -249,6 +332,27 @@ svg {
     color: #62625a;
     letter-spacing: 1.4px;
     text-transform: uppercase;
+}
+
+@media (max-width:768px) {
+    .record-boxes {
+        flex-direction: column;
+        gap: 1rem;
+        margin: 1rem auto;
+    }
+
+    .num-records {
+        padding: 20px 16px;
+        align-items: stretch;
+    }
+
+    .big-num {
+        font-size: 2.2rem;
+    }
+
+    .small-text {
+        font-size: .8rem;
+    }
 }
 
 .container-grid {
@@ -546,12 +650,84 @@ svg {
     transition: all 0.5s ease;
 }
 
+@media (max-width: 768px) {
+    .container-grid {
+        display: flex;
+        flex-direction: column;
+        grid-template-columns: 1;
+        grid-template-rows: repeat(5, 1);
+        gap: 1.2rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .purple-cont,
+    .red-cont,
+    .green-cont,
+    .blue-cont,
+    .yellow-cont {
+        flex-direction: column;
+        padding: 2.4rem;
+        gap: 1rem;
+        flex-direction: column-reverse;
+    }
+
+    .purple-heading,
+    .red-heading,
+    .green-heading,
+    .blue-heading,
+    .yellow-heading {
+        font-size: 1.6rem;
+    }
+
+    .purple-para2,
+    .red-para2,
+    .green-para2,
+    .blue-para2,
+    .yellow-para2 {
+        font-size: 1rem;
+    }
+
+    .container button {
+        font-size: .9rem;
+        padding: 8px 16px 8px 20px;
+    }
+
+    .container {
+        width: 91%;
+    }
+
+    .purple-icon,
+    .red-icon,
+    .green-icon,
+    .blue-icon,
+    .yellow-icon {
+        padding-right: 1rem;
+    }
+
+    .purple-icon svg,
+    .red-icon svg,
+    .green-icon svg,
+    .blue-icon svg,
+    .yellow-icon svg {
+        width: 36px;
+    }
+
+    .purple-icon p,
+    .red-icon p,
+    .green-icon p,
+    .blue-icon p,
+    .yellow-icon p {
+        font-size: 0.9rem;
+    }
+}
+
 .social-container {
     border: 1px solid #DBDBD1;
     border-radius: 20px;
     padding: 4rem 0;
     width: 94%;
-    margin: 2rem auto;
+    margin: 2rem auto 0 auto;
 }
 
 .social-container h2 {
@@ -713,6 +889,19 @@ svg {
     border: 1px solid var(--primary-color-text);
     padding: 4px;
     border-radius: 8px;
+}
+
+@media (max-width:768px) {
+    .social-container {
+        width: 91%;
+        padding: 2rem 2rem;
+        margin-top: 1.2rem;
+    }
+
+    .social-icons {
+        height: auto;
+        gap: 0.8rem;
+    }
 }
 
 .connection-container {
@@ -885,9 +1074,9 @@ svg {
     width: 50px;
     height: 50px;
     background-color: var(--primary-color-text);
-    padding-bottom: 2px;
+    padding-bottom: 1.4px solid white;
     border-radius: 50px;
-    border: 2px solid white;
+    border: 1.4px solid white solid white;
     position: absolute;
     right: 0px;
     bottom: 0px;
@@ -900,9 +1089,9 @@ svg {
     width: 50px;
     height: 50px;
     background-color: #1B65A1;
-    padding-bottom: 2px;
+    padding-bottom: 1.4px solid white;
     border-radius: 50px;
-    border: 2px solid white;
+    border: 1.4px solid white solid white;
     position: absolute;
     right: 0px;
     bottom: 0px;
@@ -915,12 +1104,47 @@ svg {
     width: 50px;
     height: 50px;
     background-color: #FA5C9E;
-    padding-bottom: 2px;
+    padding-bottom: 1.4px solid white;
     border-radius: 50px;
-    border: 2px solid white;
+    border: 1.4px solid white solid white;
     position: absolute;
     right: 0px;
     bottom: 0px;
+}
+
+@media (max-width: 768px) {
+    .connection-container {
+        width: 91%;
+        margin: 1.2rem auto;
+        padding: 2rem;
+    }
+
+    .connection-buttons {
+        display: none;
+    }
+
+    .connection-text {
+        margin-top: 0rem;
+    }
+
+    .connection-text h4 {
+        font-size: 1.4rem;
+    }
+
+    .connection-container p {
+        font-size: .9rem;
+        width: auto;
+    }
+
+    .social-card-container {
+        flex-direction: column;
+    }
+
+    .social-card-1,
+    .social-card-2,
+    .social-card-3 {
+        padding: 1rem;
+    }
 }
 
 .about-us {
@@ -933,7 +1157,6 @@ svg {
     border-radius: 20px;
     padding-bottom: 2rem;
     position: relative;
-    /* overflow: visible; */
 }
 
 .about-us-content {
@@ -1011,6 +1234,38 @@ svg {
 
 .aboutbox6 img {
     width: 200px;
+}
+
+@media (max-width: 768px) {
+    .about-us {
+        width: 91%;
+        padding-bottom: 1rem;
+    }
+
+    .about-us-btn {
+        padding: 16px 20px;
+    }
+
+    .about-us-content {
+        padding: 3rem 1.2rem;
+    }
+
+    .about-us-content h1 {
+        font-size: 3.2rem;
+    }
+
+    .about-us-content p {
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    .aboutbox1,
+    .aboutbox2,
+    .aboutbox3,
+    .aboutbox5,
+    .aboutbox6 {
+        display: none;
+    }
 }
 
 .open-company {
@@ -1091,6 +1346,57 @@ svg {
     font-size: 1.9rem;
     font-weight: 500;
     margin-top: 1.2rem;
+}
+
+@media (max-width: 768px) {
+    .open-company-top h1 {
+        font-size: 2rem;
+    }
+
+    .open-company-top p {
+        font-size: 1rem;
+    }
+
+    .open-company-top {
+        flex-direction: column;
+    }
+
+    .company-text {
+        width: 80%;
+    }
+
+    .open-company {
+        /* margin-top: 2rem; */
+        padding: 5rem 0rem;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .company-button {
+        margin-top: 20px;
+        padding: 8px 20px;
+        height: auto;
+    }
+
+    .open-company-bottom {
+        flex-wrap: wrap;
+        width: 86%;
+        margin: 0 auto;
+        gap: 12px;
+        padding-top: 2rem;
+    }
+
+    .open-company-bottom h5,
+    p {
+        text-align: left;
+    }
+
+    .open-company-bottom h2 {
+        text-align: right;
+        font-size: 1.6rem;
+    }
+
+
 }
 
 .fuel-container {
@@ -1243,6 +1549,56 @@ svg {
     overflow: hidden;
 }
 
+@media (max-width: 768px) {
+    .fuel-container {
+        width: 91%;
+        padding: 2rem 1rem;
+        margin-top: -32px;
+    }
+
+    .fuel-container h2 {
+        font-size: 2rem;
+    }
+
+    .fuel-grid-container {
+        display: flex;
+        overflow-x: auto;
+    }
+
+    .fuel-box {
+        flex-shrink: 0;
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .fuel-box h3 {
+        font-size: 1.3rem;
+    }
+
+    .fuel-box p {
+        font-size: 1rem;
+    }
+
+    .fuel-red img {
+        width: 160%;
+    }
+
+    .fuel-blue img {
+        width: 75%;
+    }
+
+    .fuel-grid-container::-webkit-scrollbar {
+        height: 6px;
+        /* thin scrollbar */
+    }
+
+    .fuel-grid-container::-webkit-scrollbar-thumb {
+        background-color: var(--primary-color-text);
+        border-radius: 10px;
+    }
+}
+
 .last-container {
     width: 94%;
     margin: 2rem auto;
@@ -1273,9 +1629,29 @@ svg {
     transform: translateY(-3px);
 }
 
+@media (max-width: 768px) {
+    .last-container {
+        margin: 1.4rem auto;
+        width: 91%;
+        padding: 2rem;
+        gap: 1.2rem;
+    }
+
+    .last-container h1 {
+        font-size: 2rem;
+    }
+
+    .last-container p {
+        font-size: 1rem;
+    }
+
+    .last-button {
+        padding: 16px 20px;
+    }
+}
+
 footer {
     width: 100%;
-    /* height: 100vh; */
     margin: 2rem auto;
     border-radius: 20px 20px 0 0;
     background-color: var(--primary-color-text);
@@ -1284,13 +1660,17 @@ footer {
 
 .top-footer {
     display: flex;
-    justify-content: space-between;
-    gap: 2.2rem;
+    width: 100%;
+    gap: 4rem;
     flex-wrap: wrap;
+    justify-content: start;
 }
 
-.top-content {
-    flex: 1;
+.footer-top1,
+.footer-top2 {
+    display: flex;
+    justify-content: start;
+    gap: 4vw;
 }
 
 .top-content p {
@@ -1331,6 +1711,63 @@ footer {
 .Footer_socialLinkLogo__Bqkq_ {
     fill: white;
     margin-left: 1rem;
+}
+
+@media (max-width: 768px) {
+
+    footer {
+        padding: 3rem 1rem;
+    }
+
+    .top-footer {
+        /* flex-direction: column; */
+        flex-wrap: nowrap;
+    }
+
+    .footer-top1,
+    .footer-top2 {
+        flex-direction: column;
+        gap: 3rem;
+        width: 100%;
+    }
+
+    .bottom-footer {
+        flex-direction: column;
+        padding: 2rem 0;
+        gap: 2rem;
+        align-items: start;
+        border-bottom: 1.4px solid white;
+    }
+
+    .top-content p,
+    .top-content li {
+        font-size: .9rem;
+    }
+
+    .bottom-footer img {
+        width: 250px;
+    }
+
+    .bottom-right-footer {
+        align-items: center;
+        width: 100%;
+    }
+
+    .bottom-right-footer p {
+        text-align: center;
+        font-size: .9rem;
+    }
+
+    .Footer_socialLinkLogo__Bqkq_ {
+        margin-left: 8px;
+    }
+
+    .footer-icon-container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
 }
 
 footer svg:hover {
