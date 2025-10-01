@@ -661,6 +661,11 @@ svg {
         justify-content: center;
     }
 
+    .green-cont, .yellow-cont {
+        width: 100%;
+        margin: 0 auto;
+    }
+
     .purple-cont,
     .red-cont,
     .green-cont,
